@@ -89,4 +89,6 @@ global.gc()
 console.log(usedSize())
 ```
 ## WeakMap
-WeakMap 
+WeakMap 对象是一组健值对的集合，其中的键是弱引用对象，而值可以是任意。
+
+注意，WeakMap 弱引用的只是键名，而不是键值。键值依然是正常引用。
